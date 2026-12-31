@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.exe
+# LIMS models and run output stay out of the repository
+*.dmp
+*.trc
+runs/
